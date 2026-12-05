@@ -1,4 +1,5 @@
-local Rayfield = loadstring(game:HttpGet("https://sirius.menu/rayfield"))()
+local rayUrl = "https://" .. "raw." .. "githubusercontent.com" .. "/SiriusSoftwareLtd/Rayfield/main/source.lua"
+local Rayfield = loadstring(game:HttpGet(rayUrl, true))()
 local VirtualInputManager = game:GetService("VirtualInputManager")
 local UserInputService = game:GetService("UserInputService")
 local TweenService = game:GetService("TweenService")
